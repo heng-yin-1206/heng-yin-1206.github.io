@@ -1,13 +1,13 @@
 ---
 # Display name
-title: Alex Johnson
+title: Heng Yin
 
 # Name pronunciation (optional)
 name_pronunciation: ''
 
 # Full name (for SEO)
-first_name: Alex
-last_name: Johnson
+first_name: Heng
+last_name: Yin
 
 # Pronouns (optional)
 pronouns: he/him
@@ -23,18 +23,18 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Senior AI Research Scientist
+role: Artificial Intelligence Enthusiast
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+  - name: Sichuan Agricultural University
+    url: https://www.sicau.edu.cn/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'mailto:alex.johnson@meta.com'
+    url: 'heng.y@foxmail.com'
     label: E-mail Me
   - icon: brands/x
     url: https://twitter.com/AlexAIResearch
@@ -48,10 +48,10 @@ profiles:
     url: https://orcid.org/0000-0002-1825-0097
 
 interests:
-  - Large Language Models
-  - Computer Vision
+  - Machine Learning
   - Reinforcement Learning
-  - AI Ethics
+  - Computer Vision
+  - Spectral Modeling
 
 education:
   - area: PhD Computer Science (AI Focus)
